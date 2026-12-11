@@ -1,0 +1,1 @@
+(()=>{const menu=$('journey');menu.querySelectorAll('[data-pitch]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();menu.hidden=true;$('journeyToggle').setAttribute('aria-expanded','false');switchMode(true);requestAnimationFrame(()=>$(a.dataset.pitch).scrollIntoView({behavior:'smooth'}))}));})();
